@@ -152,9 +152,9 @@ Seven repositories, Apache 2.0, spanning capture, graph modelling, enrichment, q
 [![Wenzel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Wenzel)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4](https://github.com/Wenzel/vmsifter/pull/4) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-2. 🎉 Merged PR [#5](https://github.com/Wenzel/vmsifter/pull/5) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-3. 🗣 Commented on [#1](https://github.com/Wenzel/vmsifter/pull/1#issuecomment-7756739098) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-4. 🗣 Commented on [#1](https://github.com/Wenzel/vmsifter/pull/1#issuecomment-7756576358) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-5. ❌ Closed PR [#1](https://github.com/Wenzel/vmsifter/pull/1) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
+1. 🗣 Commented on [#10](https://github.com/Wenzel/vmsifter/issues/10#issuecomment-7825526720) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
+2. 🗣 Commented on [#15](https://github.com/Wenzel/vmsifter/issues/15#issuecomment-7825525954) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
+3. 🔒 Closed issue [#15](https://github.com/Wenzel/vmsifter/issues/15) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
+4. 🗣 Commented on [#13](https://github.com/Wenzel/vmsifter/issues/13#issuecomment-7825524490) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
+5. 🔒 Closed issue [#14](https://github.com/Wenzel/vmsifter/issues/14) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
 <!--END_SECTION:activity-->
