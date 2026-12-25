@@ -152,9 +152,9 @@ Seven repositories, Apache 2.0, spanning capture, graph modelling, enrichment, q
 [![Wenzel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Wenzel)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#22](https://github.com/Wenzel/vmsifter/pull/22) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-2. ℹ️ Reopened PR [#22](https://github.com/Wenzel/vmsifter/pull/22) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-3. ❌ Closed PR [#22](https://github.com/Wenzel/vmsifter/pull/22) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-4. 🎉 Merged PR [#21](https://github.com/Wenzel/vmsifter/pull/21) in [Wenzel/vmsifter](https://github.com/Wenzel/vmsifter)
-5. 🎉 Merged PR [#105](https://github.com/Wenzel/awesome-virtualization/pull/105) in [Wenzel/awesome-virtualization](https://github.com/Wenzel/awesome-virtualization)
+1. 🔒 Closed issue [#1](https://github.com/Wenzel/kafl.targets/issues/1) in [Wenzel/kafl.targets](https://github.com/Wenzel/kafl.targets)
+2. 🎉 Merged PR [#2](https://github.com/Wenzel/kafl.targets/pull/2) in [Wenzel/kafl.targets](https://github.com/Wenzel/kafl.targets)
+3. 🎉 Merged PR [#6](https://github.com/Wenzel/kafl.targets/pull/6) in [Wenzel/kafl.targets](https://github.com/Wenzel/kafl.targets)
+4. 🎉 Merged PR [#3](https://github.com/Wenzel/kafl.targets/pull/3) in [Wenzel/kafl.targets](https://github.com/Wenzel/kafl.targets)
+5. 🎉 Merged PR [#5](https://github.com/Wenzel/kafl.qemu/pull/5) in [Wenzel/kafl.qemu](https://github.com/Wenzel/kafl.qemu)
 <!--END_SECTION:activity-->
