@@ -152,9 +152,9 @@ Seven repositories, Apache 2.0, spanning capture, graph modelling, enrichment, q
 [![Wenzel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Wenzel)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#75](https://github.com/OSWatcher/frontend/pull/75) in [OSWatcher/frontend](https://github.com/OSWatcher/frontend)
-2. 🎉 Merged PR [#87](https://github.com/OSWatcher/graphql-api/pull/87) in [OSWatcher/graphql-api](https://github.com/OSWatcher/graphql-api)
-3. 🎉 Merged PR [#141](https://github.com/OSWatcher/oswatcher-procedures/pull/141) in [OSWatcher/oswatcher-procedures](https://github.com/OSWatcher/oswatcher-procedures)
-4. 💪 Opened PR [#75](https://github.com/OSWatcher/frontend/pull/75) in [OSWatcher/frontend](https://github.com/OSWatcher/frontend)
-5. 💪 Opened PR [#87](https://github.com/OSWatcher/graphql-api/pull/87) in [OSWatcher/graphql-api](https://github.com/OSWatcher/graphql-api)
+1. 🎉 Merged PR [#9](https://github.com/Wenzel/kafl.targets/pull/9) in [Wenzel/kafl.targets](https://github.com/Wenzel/kafl.targets)
+2. 💪 Opened PR [#9](https://github.com/Wenzel/kafl.targets/pull/9) in [Wenzel/kafl.targets](https://github.com/Wenzel/kafl.targets)
+3. 🎉 Merged PR [#6](https://github.com/Wenzel/kafl.qemu/pull/6) in [Wenzel/kafl.qemu](https://github.com/Wenzel/kafl.qemu)
+4. 💪 Opened PR [#6](https://github.com/Wenzel/kafl.qemu/pull/6) in [Wenzel/kafl.qemu](https://github.com/Wenzel/kafl.qemu)
+5. ❗ Opened issue [#8](https://github.com/Wenzel/kafl.targets/issues/8) in [Wenzel/kafl.targets](https://github.com/Wenzel/kafl.targets)
 <!--END_SECTION:activity-->
